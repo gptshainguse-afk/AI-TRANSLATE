@@ -1,0 +1,8 @@
+{
+  "name": "Audio Translator Pro",
+  "description": "An application to transcribe and translate audio files into various languages using the power of the Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
